@@ -1,5 +1,5 @@
 # Disruptive Technologies: Web and Video Conferencing
-### by Patrick Angelo A. Soriano
+### _by Patrick Angelo A. Soriano_
 
 Living in the 21st century means having to experience the rapid production and proliferation of technologies around us. In the past couple of years, we have first-handedly witnessed and experienced changes in our daily lives that are ushered by technologies – performing certain tasks more efficiently and effectively. One example being the upgrade from telephones to cell phones, and currently, to smartphones in which numerous tasks can be performed, most of which used to require additional resources, infrastructures, energy, time, and many more. Moreover, it is not only our individual personal lives that are being affected, but industries as well, such as businesses. Technologies now assist, support, and mediate businesses in their day-to-day operations to which it has become a necessary aspect; inability to catch up with the constantly-evolving technology may cause consequences that are destructive (Melo, 2018; Da Costa, 2021).
 
@@ -7,7 +7,7 @@ In relation, businesses find opportunities in technologies – most of the succe
 
 As for Christensen, Raynor, and McDonald (2015) the term disruptive technology has been widely misused and misunderstood ever since it became popular. As for this matter, it is important to know the main characteristics of a disruptive technology before considering a certain product as one. First, “disruptive” has a negative ring to it wherein people might assume that when a technology is disruptive, it negatively affects the user or the society. Disruption, from Christensen himself, happens when “_a smaller company with fewer resources is able to successfully **challenge established incumbent businesses**_” which is through **creating a market of their own** by **targeting the overlooked market segment by these large businesses**. The product could also be the following (based on Christensen, 2014):
 
-* **New **– Disruptive technologies do not provide the same product, for it targets a new set of customers. Hence, selling the same product would not create a new nor different market, but target the same people as those established businesses. (_Example: E-mails were new when the in-real-life mailing industry was disrupted_)
+* **New** – Disruptive technologies do not provide the same product, for it targets a new set of customers. Hence, selling the same product would not create a new nor different market, but target the same people as those established businesses. (_Example: E-mails were new when the in-real-life mailing industry was disrupted_)
 
 * **Simple** – Customers usually resort to less-complicated options, particularly products that are effective without having to spend more time performing tasks. (_Example: The Grab App allows users to book a ride through a few taps_).
 
