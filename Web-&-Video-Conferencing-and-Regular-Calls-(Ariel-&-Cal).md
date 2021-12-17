@@ -1,5 +1,3 @@
-# Web & Video Conferencing and Regular Calls (Ariel & Cal)
-
 ### Video Conferencing Vs. Traditional Call Industry
 Before, regular calls or phone conferences through landline were the most efficient way of communication, especially in the corporate setting. By pressing a few buttons, people can converse with their loved ones, colleagues, and coworkers easily. However, the rise of cell phones has killed off the profusion of landlines. 
 
